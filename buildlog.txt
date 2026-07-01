@@ -1,0 +1,4 @@
+Gemini 3.1 Pro for planning and coding
+- Included some swiper documentation reference such as cdn version and options for latest version.
+- Structure of the slider content
+- Explicitly said to encrypt and decrypt the API key
